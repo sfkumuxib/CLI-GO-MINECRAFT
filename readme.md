@@ -1,4 +1,4 @@
-# ⛏️ CGM — CLI Go Minecraft Launcher
+# ⛏️ CGM — CLI Go Minecraft
 
 ![Go](https://shields.io)
 ![Linux](https://shields.io)
@@ -8,7 +8,7 @@
 
 Lightweight terminal-based Minecraft launcher written in Go for Linux.
 
---
+Guide/Гайд
 
 ## 🇷🇺 НА РУССКОМ ЯЗЫКЕ
 
