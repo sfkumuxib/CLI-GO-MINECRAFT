@@ -2,7 +2,7 @@
   <img src="images-no-bg-preview%20(carve.photos).png" width="160" alt="CGM Logo">
 </p>
 
-#CGM — CLI Go Minecraft
+# CGM — CLI Go Minecraft
 
 ![Go](https://shields.io)
 ![Linux](https://shields.io)
@@ -14,7 +14,7 @@ Lightweight terminal-based Minecraft launcher written in Go for Linux.
 
 Guide/Гайд
 
-##НА РУССКОМ ЯЗЫКЕ!!!
+## НА РУССКОМ ЯЗЫКЕ!!!
 
 1. Распакуй в `home` или любую директорию!
 2. Открой терминал (`Ctrl + Alt + T`)!
@@ -35,7 +35,7 @@ CGM
 
 ---
 
-##IN ENGLISH!!!
+## IN ENGLISH!!!
 
 1. Extract to `home` or any directory!
 2. Open the terminal (`Ctrl + Alt + T`)!
