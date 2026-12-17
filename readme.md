@@ -14,6 +14,8 @@ Lightweight terminal-based Minecraft launcher written in Go for Linux.
 
 Guide/Гайд
 
+---
+
 ## НА РУССКОМ ЯЗЫКЕ!!!
 
 1. Распакуй в `home` или любую директорию!
