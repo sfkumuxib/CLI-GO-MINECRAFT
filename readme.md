@@ -1,4 +1,7 @@
-![Uploading images-no-bg-preview (carve.photos).png…]()
+<p align="center">
+  <img src="images-no-bg-preview%20(carve.photos).png" width="160" alt="CGM Logo">
+</p>
+
 # ⛏️ CGM — CLI Go Minecraft
 
 ![Go](https://shields.io)
